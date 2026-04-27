@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <title>마라탕 밀키트(1개입/3개입) | 마켓컬리</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <div id="top_bnr">
+        <div class="msg">
+            <p>지금 가입하고 최대 1만원 받아가세요.</p>
+            <a href="#" class="close_btn">x</a>
+        </div>
+    </div>
+    <div id="wrap">
+        <header>
+            <!-- 1행 -->
+            <div class="h_top">
+                <ul class="lnb">
+                    <li><a href="#">회원가입</a></li>
+                    <li><a href="#">로그인</a></li>
+                    <li><a href="#">고객센터</a></li>
+                </ul>
+            </div>
+            <!-- 2행 -->
+            <div class="h_middle">
+                <div class="logo_category">
+                    <h1><a href="./index.html"><img src="./images/logo.png" alt="kurly"></a></h1>
+                    <ul class="cate">
+                        <!-- on/off 기능이 있는 탭메뉴 등은 on대상에만 active(활성화)이름 설정하기 -->
+                        <li class="active"><a href="#">마켓컬리</a></li>
+                        <li><a href="#">뷰티컬리</a></li>
+                    </ul>
+                </div>
+                <div class="search_box">
+                    <p class="search_text">검색어를 입력해주세요</p>
+                    <a href="#" class="search_btn"><img src="./images/search.png" alt="검색하기"></a>
+                </div>
+                <ul class="lnb_user">
+                    <li class="map"><a href="#"><img src="./images/map.png" alt="매장찾기"></a></li>
+                    <li class="like"><a href="#"><img src="./images/like.png" alt="관심상품보기"></a></li>
+                    <li class="cart"><a href="#"><img src="./images/cart.png" alt="장바구니"></a></li>
+                </ul>
+            </div>
+            <!-- 3행 -->
+            <div class="h_bottom">
+                <div id="category_menu">
+                    <a href="#">
+                        <img src="./images/category.png" alt=""><span>카테고리</span><!-- img가 인라인태그이므로 형제는 인라인태그만 오는게 기본 -->
+                    </a>
+                    <!-- 마우스 올렸을 때 펼쳐지는 메뉴 -->
+                    <ul class="menu_open">
+                        <li><a href="#">설선물특가</a></li>
+                        <li><a href="#">더퍼플셀렉션</a></li>
+                    </ul>
+                </div>
+                <nav>
+                    <ul id="gnb">
+                        <li class="best"><a href="#">베스트</a></li>
+                        <li class="sale"><a href="#">세일</a></li>
+                        <li class="fashion"><a href="#">패션</a></li>
+                        <li class="living"><a href="#">리빙</a></li>
+                        <li class="new_product"><a href="#">신상</a></li>
+                        <li class="special_price_benefit"><a href="#">특가/혜택</a></li>
+                    </ul>
+                </nav>
+                <a href="#" class="delivery_info">
+                    <em>샛별·하루</em> 배송안내
+                </a>
+            </div>
+        </header>
+        <main>
+            <!-- 1. 상품주문 -->
+            <div id="product_container">
+                <!-- 1-1. 썸네일 슬라이드 -->
+                <!-- 뷰포트영역 -> 전체너비 -> 개별슬라이드 -> 공통버튼(개별) -->
+                <!-- 전체너비와 공통버튼은 형제관계 / 전체너비와 개별슬라이드는 부모자식관계 -->
+                <div class="thumnail_viewport"><!-- w430 -->
+                    <div class="thumnail_full"><!-- w860(430*2) -->
+                        <img src="./images/thumnail_detail1.jpg" alt="1번 썸네일">
+                        <img src="./images/thumnail_detail2.jpg" alt="2번 썸네일">
+                    </div>
+                    <a href="#" class="prev"><img src="./images/prev.png" alt="이전 상품보기"></a>
+                    <a href="#" class="next"><img src="./images/next.png" alt="다음 상품보기"></a>
+                </div>
+                <!-- 1-2. 상품 주문 -->
+                <div class="right_contents">
+                    <p>매콤한 마라탕과 간단한 밀키트의 조합</p>
+                    <h1>마라탕 밀키트(1개입/3개입)</h1>
+                    <p>원산지 : 상품설명 / 상세정보 참조</p>
+                    <p class="price"><em>11,800원</em></p>
+                    <dl class="info">
+                        <dt>배송</dt>
+                        <dd>샛별배송</dd>
+                        <dt>판매자</dt>
+                        <dd>컬리</dd>
+                        <dt>포장타입</dt>
+                        <dd>냉동(종이포함)<br>택배배송은 보호제로 스티로폼을 사용합니다.</dd>
+                    </dl>
+                    <p class="order_price">총<em>0</em>원</p>
+                    <a href="#" class="cart_btn">장바구니 담기</a>
+                </div>
+            </div>
+            <!-- 2. 상품상세페이지 -->
+            <div id="detail_page"><img src="./images/detail.jpg" alt=""></div>
+        </main>
+        <footer></footer>
+    </div>
+</body>
+</html>
